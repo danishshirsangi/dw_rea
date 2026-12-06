@@ -1,0 +1,8 @@
+*.apk
+*.xapk
+*.dex
+*.jks
+*.keystore
+.env
+__pycache__/
+*.py[cod]
